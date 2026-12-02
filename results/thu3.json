@@ -1,0 +1,81 @@
+{
+  "name": "thu3",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Thêm lật ngang vào cấu hình thu2 để kiểm tra tác động riêng của augmentation đơn giản.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "0",
+  "train_seconds": 80,
+  "labels": "aede5e46741e",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 30,
+        "tp": 15,
+        "fp": 4,
+        "ap50": 56.7,
+        "recall": 50.0,
+        "precision": 78.9
+      },
+      "car": {
+        "support": 88,
+        "tp": 61,
+        "fp": 22,
+        "ap50": 73.8,
+        "recall": 69.3,
+        "precision": 73.5
+      },
+      "all": {
+        "support": 118,
+        "tp": 76,
+        "fp": 26,
+        "ap50": 65.2,
+        "recall": 64.4,
+        "precision": 74.5
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 0,
+        "ap50": 99.4,
+        "recall": 92.3,
+        "precision": 100.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 0,
+        "ap50": 99.7,
+        "recall": 95.8,
+        "precision": 100.0
+      }
+    }
+  }
+}

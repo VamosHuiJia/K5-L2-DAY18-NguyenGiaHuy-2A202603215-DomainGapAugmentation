@@ -1,0 +1,15 @@
+{
+  "note": "Thêm mosaic vào thu3 để kiểm tra augmentation nâng cao có cải thiện AP50 trên ảnh thật không.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "mosaic": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
